@@ -1,5 +1,5 @@
 {
- "updated": 1798569417,
+ "updated": 1798569472,
  "list": [
   {
    "id": 1,
@@ -194,7 +194,7 @@
    "tier": 1,
    "start": "2027-03-22",
    "end": "2027-03-28",
-   "city": "Singapore",
+   "city": null,
    "country": "SG",
    "online": false,
    "prize": 1250000,
@@ -554,7 +554,7 @@
    "tier": 1,
    "start": "2027-10-09",
    "end": "2027-10-17",
-   "city": "Singapore",
+   "city": null,
    "country": "SG",
    "online": false,
    "prize": 1000000,
@@ -663,7 +663,7 @@
    "slots": 16,
    "teams": [],
    "state": "scheduled",
-   "link": "https://blast.tv/cs/tournaments/iem-beijing-2027",
+   "link": "https://pro.eslgaming.com/tour/details/iem-beijing-2027/",
    "checked": "2026-12-29",
    "note": "Źródła się różnią: ESL podaje start 30 października, BLAST 1 listopada.",
    "note_en": "Sources differ: ESL says it starts on 30 October, BLAST says 1 November."
@@ -675,7 +675,7 @@
    "start": "2027-11-08",
    "end": "2027-11-14",
    "city": "Hong Kong",
-   "country": "HK",
+   "country": null,
    "online": false,
    "prize": 1250000,
    "currency": "USD",

@@ -1,0 +1,24 @@
+name: Turnieje
+on:
+  schedule:
+    - cron: "17 5 * * *"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: turnieje
+jobs:
+  pobierz:
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - uses: actions/checkout@v4
+      - name: Pobierz turnieje
+        run: python3 pobierz.py
+        env:
+          BALLDONTLIE_KEY: ${{ secrets.BALLDONTLIE_KEY }}
+      - name: Zapisz
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add turnieje.json
+          git commit -m "Turnieje: aktualizacja" && git push

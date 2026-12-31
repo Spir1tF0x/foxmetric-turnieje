@@ -1,5 +1,5 @@
 {
- "updated": 1798569472,
+ "updated": 1798676868,
  "list": [
   {
    "id": 1,
@@ -7,7 +7,7 @@
    "tier": 1,
    "start": "2027-01-14",
    "end": "2027-01-24",
-   "city": null,
+   "city": "Attard",
    "country": "MT",
    "online": false,
    "prize": 500000,
@@ -30,9 +30,35 @@
    ],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/blast-premier-event-1-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": "Malta Studio",
+   "entry": "12 drużyn jest już znanych, 4 wejdą z zamkniętych kwalifikacji: Europa, Ameryka Północna, Ameryka Południowa i Azja.",
+   "entry_en": "12 teams are known, 4 will come from closed qualifiers: Europe, North America, South America and Asia.",
+   "stages": [
+    {
+     "name": "Cztery grupy",
+     "name_en": "Four groups",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 2,
@@ -67,9 +93,43 @@
    ],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/pgl-bucharest-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Bukareszt",
+   "venue": "PGL Studios",
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Mecz o 3. miejsce",
+     "name_en": "Third-place match",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 3,
@@ -87,9 +147,44 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pro.eslgaming.com/tour/cs/krakow/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": "TAURON Arena Kraków",
+   "entry": "Pierwsza ósemka rankingu Valve zaczyna od etapu 2. Miejsca 9–20 i 4 dzikie karty grają od etapu 1.",
+   "entry_en": "The top 8 of the Valve ranking start in stage 2. Places 9–20 and 4 wildcards play from stage 1.",
+   "stages": [
+    {
+     "name": "Etap 1",
+     "name_en": "Stage 1",
+     "start": "2027-01-27",
+     "end": "2027-01-29",
+     "format": "16 drużyn, do dwóch porażek, mecze do 2 wygranych map",
+     "format_en": "16 teams, double elimination, best of 3"
+    },
+    {
+     "name": "Etap 2",
+     "name_en": "Stage 2",
+     "start": "2027-01-30",
+     "end": "2027-02-02",
+     "format": "dwie grupy po 8, do dwóch porażek, mecze do 2 wygranych map",
+     "format_en": "two groups of 8, double elimination, best of 3"
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": "2027-02-04",
+     "end": "2027-02-07",
+     "format": "8 drużyn, przegrany odpada; do 2 wygranych map, finał do 3",
+     "format_en": "8 teams, single elimination; best of 3, final best of 5"
+    }
+   ],
+   "sources": [
+    "https://pro.eslgaming.com/tour/2026/03/2027-updates-iem-krakow-2027-additional-information/",
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 4,
@@ -124,9 +219,43 @@
    ],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/pgl-cluj-napoca",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Kluż-Napoka",
+   "venue": "BT Arena",
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Mecz o 3. miejsce",
+     "name_en": "Third-place match",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 5,
@@ -144,15 +273,22 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://starladder.com/en/news/stake-ranked-to-return-with-six-cs2-events-in-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Belgrad",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 6,
    "name": "ESL Pro League Season 25",
    "tier": 1,
-   "start": "2027-03-04",
+   "start": "2027-03-07",
    "end": "2027-03-14",
    "city": "Stockholm",
    "country": "SE",
@@ -163,10 +299,19 @@
    "slots": 16,
    "teams": [],
    "state": "scheduled",
-   "link": "https://pro.eslgaming.com/tour/2026/03/2027-updates-iem-krakow-2027-additional-information/",
-   "checked": "2026-12-29",
-   "note": "Źródła się różnią: ESL podaje start 4 marca, BLAST 6 marca.",
-   "note_en": "Sources differ: ESL says it starts on 4 March, BLAST says 6 March."
+   "link": "https://pro.eslgaming.com/tour/details/esl-pro-league-season-25/",
+   "checked": "2026-12-31",
+   "note": "Źródła się różnią: strona turnieju ESL podaje start 7 marca, BLAST 6 marca, a wcześniejszy wpis ESL 4 marca.",
+   "note_en": "Sources differ: the ESL tournament page says it starts on 7 March, BLAST says 6 March, and an earlier ESL post says 4 March.",
+   "major": false,
+   "city_pl": "Sztokholm",
+   "venue": null,
+   "entry": "12 najlepszych drużyn rankingu Valve i po jednej z ligi ESL Challenger w Europie, Ameryce Północnej, Ameryce Południowej i Azji z Oceanią.",
+   "entry_en": "The top 12 teams of the Valve ranking and one each from the ESL Challenger League in Europe, North America, South America and Asia-Oceania.",
+   "stages": null,
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 7,
@@ -184,9 +329,43 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/pgl-lodz-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": "Atlas Arena",
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Mecz o 3. miejsce",
+     "name_en": "Third-place match",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 8,
@@ -204,9 +383,35 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/blast-premier-event-2-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza wstępna (play-in)",
+     "name_en": "Play-ins",
+     "start": "2027-03-22",
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": "2027-03-26",
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 9,
@@ -224,15 +429,22 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://starladder.com/en/news/stake-ranked-to-return-with-six-cs2-events-in-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Belgrad",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 10,
    "name": "IEM USA 2027",
    "tier": 1,
-   "start": "2027-04-03",
+   "start": "2027-04-05",
    "end": "2027-04-11",
    "city": null,
    "country": "US",
@@ -243,10 +455,28 @@
    "slots": 16,
    "teams": [],
    "state": "scheduled",
-   "link": "https://pro.eslgaming.com/tour/cs/usa/",
-   "checked": "2026-12-29",
-   "note": "Źródła się różnią: ESL podaje start 3 kwietnia, BLAST 5 kwietnia.",
-   "note_en": "Sources differ: ESL says it starts on 3 April, BLAST says 5 April."
+   "link": "https://pro.eslgaming.com/tour/details/iem-usa-2027/",
+   "checked": "2026-12-31",
+   "note": null,
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": "11 najlepszych drużyn rankingu Valve, po jednej najlepszej z Ameryki Północnej i Południowej oraz 3 z zamkniętych kwalifikacji.",
+   "entry_en": "The top 11 teams of the Valve ranking, the best one from North and South America each, and 3 from closed qualifiers.",
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 11,
@@ -264,9 +494,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pley.gg/cs2/cs2-tournament-calendar/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": "Data tylko z kalendarza pley.gg, bez potwierdzenia na stronie organizatora.",
-   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website."
+   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website.",
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 12,
@@ -284,9 +521,43 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/pgl-ulaanbaatar-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Ułan Bator",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Mecz o 3. miejsce",
+     "name_en": "Third-place match",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 13,
@@ -304,9 +575,36 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pro.eslgaming.com/tour/cs/rio/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": "Farmasi Arena",
+   "entry": "11 najlepszych drużyn rankingu Valve, po jednej najlepszej z Ameryki Północnej i Południowej oraz 3 z zamkniętych kwalifikacji.",
+   "entry_en": "The top 11 teams of the Valve ranking, the best one from North and South America each, and 3 from closed qualifiers.",
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": "dwie grupy po 8, do dwóch porażek, mecze do 2 wygranych map",
+     "format_en": "two groups of 8, double elimination, best of 3"
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": "8 drużyn, przegrany odpada; do 2 wygranych map, finał do 3",
+     "format_en": "8 teams, single elimination; best of 3, final best of 5"
+    }
+   ],
+   "sources": [
+    "https://pro.eslgaming.com/tour/details/iem-rio-2027/",
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 14,
@@ -324,9 +622,35 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/blast-premier-event-3-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Ułan Bator",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Dwie grupy",
+     "name_en": "Two groups",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 15,
@@ -344,9 +668,51 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/fire-buenos-aires-major-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": true,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Etap 1",
+     "name_en": "Stage 1",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Etap 2",
+     "name_en": "Stage 2",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Etap 3",
+     "name_en": "Stage 3",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 16,
@@ -364,9 +730,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://starladder.com/en/news/stake-ranked-to-return-with-six-cs2-events-in-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Belgrad",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 17,
@@ -384,9 +757,43 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/esports-world-cup-2027-cs2",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Rijad",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Cztery grupy",
+     "name_en": "Four groups",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Mecz o 3. miejsce",
+     "name_en": "Third-place match",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 18,
@@ -404,9 +811,43 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pro.eslgaming.com/tour/cs/cologne/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Kolonia",
+   "venue": "LANXESS arena",
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Etap 1",
+     "name_en": "Stage 1",
+     "start": "2027-08-04",
+     "end": "2027-08-06",
+     "format": "16 drużyn, do dwóch porażek, mecze do 2 wygranych map",
+     "format_en": "16 teams, double elimination, best of 3"
+    },
+    {
+     "name": "Etap 2",
+     "name_en": "Stage 2",
+     "start": "2027-08-07",
+     "end": "2027-08-10",
+     "format": "dwie grupy po 8, do dwóch porażek, mecze do 2 wygranych map",
+     "format_en": "two groups of 8, double elimination, best of 3"
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": "2027-08-12",
+     "end": "2027-08-15",
+     "format": "8 drużyn, przegrany odpada; do 2 wygranych map, finał do 3",
+     "format_en": "8 teams, single elimination; best of 3, final best of 5"
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 19,
@@ -424,9 +865,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pley.gg/cs2/cs2-tournament-calendar/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": "Data tylko z kalendarza pley.gg, bez potwierdzenia na stronie organizatora.",
-   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website."
+   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website.",
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 20,
@@ -444,9 +892,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pley.gg/cs2/cs2-tournament-calendar/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": "Data tylko z kalendarza pley.gg, bez potwierdzenia na stronie organizatora.",
-   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website."
+   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website.",
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 21,
@@ -464,9 +919,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://starladder.com/en/news/stake-ranked-to-return-with-six-cs2-events-in-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Belgrad",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 22,
@@ -484,9 +946,43 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/pgl-september-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Mecz o 3. miejsce",
+     "name_en": "Third-place match",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 23,
@@ -504,15 +1000,41 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/blast-premier-event-4-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 24,
    "name": "ESL Pro League Season 26",
    "tier": 1,
-   "start": "2027-09-23",
+   "start": "2027-09-25",
    "end": "2027-10-03",
    "city": null,
    "country": null,
@@ -523,10 +1045,19 @@
    "slots": 16,
    "teams": [],
    "state": "scheduled",
-   "link": "https://pro.eslgaming.com/tour/cs/",
-   "checked": "2026-12-29",
-   "note": "Źródła się różnią: ESL podaje start 23 września, BLAST 25 września.",
-   "note_en": "Sources differ: ESL says it starts on 23 September, BLAST says 25 September."
+   "link": "https://pro.eslgaming.com/tour/details/esl-pro-league-season-26/",
+   "checked": "2026-12-31",
+   "note": null,
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": "11 najlepszych drużyn rankingu Valve, po jednej z ligi ESL Challenger w Europie, Ameryce Północnej, Ameryce Południowej i Azji z Oceanią oraz 1 dzika karta.",
+   "entry_en": "The top 11 teams of the Valve ranking, one each from the ESL Challenger League in Europe, North America, South America and Asia-Oceania, and 1 wildcard.",
+   "stages": null,
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 25,
@@ -544,9 +1075,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://starladder.com/en/news/stake-ranked-to-return-with-six-cs2-events-in-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Belgrad",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 26,
@@ -564,9 +1102,43 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/pgl-singapore-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Mecz o 3. miejsce",
+     "name_en": "Third-place match",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 27,
@@ -574,7 +1146,7 @@
    "tier": 1,
    "start": "2027-10-10",
    "end": "2027-10-17",
-   "city": null,
+   "city": "Attard",
    "country": "MT",
    "online": false,
    "prize": 1250000,
@@ -584,9 +1156,35 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/blast-premier-event-5-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Faza grupowa",
+     "name_en": "Group stage",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 28,
@@ -594,7 +1192,7 @@
    "tier": 1,
    "start": "2027-10-18",
    "end": "2027-10-25",
-   "city": null,
+   "city": "Attard",
    "country": "MT",
    "online": false,
    "prize": null,
@@ -604,9 +1202,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pley.gg/cs2/cs2-tournament-calendar/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": "Data tylko z kalendarza pley.gg, bez potwierdzenia na stronie organizatora.",
-   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website."
+   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website.",
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 29,
@@ -624,9 +1229,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pley.gg/cs2/cs2-tournament-calendar/",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": "Data tylko z kalendarza pley.gg, bez potwierdzenia na stronie organizatora.",
-   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website."
+   "note_en": "Date only from the pley.gg calendar, not confirmed on the organizer website.",
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 30,
@@ -644,15 +1256,49 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://starladder.com/en/news/starladder-announces-starseries-season-21-season-overview-format-and-prize-pool",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": null,
+   "venue": null,
+   "entry": "7 drużyn z rankingu Valve i zwycięzca zamkniętych kwalifikacji.",
+   "entry_en": "7 teams from the Valve ranking and the winner of the closed qualifier.",
+   "stages": [
+    {
+     "name": "Otwarte kwalifikacje (online)",
+     "name_en": "Open qualifier (online)",
+     "start": "2027-09-07",
+     "end": "2027-09-08",
+     "format": "przegrany odpada, awansuje 1 drużyna",
+     "format_en": "single elimination, 1 team advances"
+    },
+    {
+     "name": "Zamknięte kwalifikacje (online)",
+     "name_en": "Closed qualifier (online)",
+     "start": "2027-09-14",
+     "end": "2027-09-19",
+     "format": "16 drużyn, cztery grupy i playoffy, awansuje 1 drużyna",
+     "format_en": "16 teams, four groups and playoffs, 1 team advances"
+    },
+    {
+     "name": "Turniej główny",
+     "name_en": "Main event",
+     "start": "2027-10-21",
+     "end": "2027-10-24",
+     "format": "8 drużyn, do dwóch porażek; do 2 wygranych map, finał do 3",
+     "format_en": "8 teams, double elimination; best of 3, final best of 5"
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 31,
    "name": "IEM Beijing 2027",
    "tier": 1,
-   "start": "2027-10-30",
+   "start": "2027-11-01",
    "end": "2027-11-07",
    "city": "Beijing",
    "country": "CN",
@@ -664,9 +1310,18 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://pro.eslgaming.com/tour/details/iem-beijing-2027/",
-   "checked": "2026-12-29",
-   "note": "Źródła się różnią: ESL podaje start 30 października, BLAST 1 listopada.",
-   "note_en": "Sources differ: ESL says it starts on 30 October, BLAST says 1 November."
+   "checked": "2026-12-31",
+   "note": null,
+   "note_en": null,
+   "major": false,
+   "city_pl": "Pekin",
+   "venue": null,
+   "entry": "10 najlepszych drużyn rankingu Valve, po jednej najlepszej z Ameryki Północnej, Południowej i Azji oraz 3 z zamkniętych kwalifikacji.",
+   "entry_en": "The top 10 teams of the Valve ranking, the best one from North America, South America and Asia each, and 3 from closed qualifiers.",
+   "stages": null,
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 32,
@@ -684,9 +1339,35 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/blast-premier-event-6-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Hongkong",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Dwie grupy",
+     "name_en": "Two groups",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   },
   {
    "id": 33,
@@ -704,9 +1385,16 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://starladder.com/en/news/stake-ranked-to-return-with-six-cs2-events-in-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": false,
+   "city_pl": "Belgrad",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": null,
+   "sources": []
   },
   {
    "id": 34,
@@ -724,9 +1412,51 @@
    "teams": [],
    "state": "scheduled",
    "link": "https://blast.tv/cs/tournaments/perfect-world-shanghai-major-2027",
-   "checked": "2026-12-29",
+   "checked": "2026-12-31",
    "note": null,
-   "note_en": null
+   "note_en": null,
+   "major": true,
+   "city_pl": "Szanghaj",
+   "venue": null,
+   "entry": null,
+   "entry_en": null,
+   "stages": [
+    {
+     "name": "Etap 1",
+     "name_en": "Stage 1",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Etap 2",
+     "name_en": "Stage 2",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Etap 3",
+     "name_en": "Stage 3",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    },
+    {
+     "name": "Playoffy",
+     "name_en": "Playoffs",
+     "start": null,
+     "end": null,
+     "format": null,
+     "format_en": null
+    }
+   ],
+   "sources": [
+    "https://pley.gg/cs2/cs2-tournament-calendar/"
+   ]
   }
  ]
 }
